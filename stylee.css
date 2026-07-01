@@ -1,13 +1,14 @@
-h1{
-   text-align: center 
-}
-h2{
-   text-align: center
+body {
+  background-color:#4D4D4D;
 }
 
+h1 {
+ font-family: Georgia; 
+    color:#81559E;
+  text-align: center;
+}
 
-
-
-ul {
-  list-style-type: none;
+h2 {
+  font-family: Georgia;
+  font-size: 20px;
 }
