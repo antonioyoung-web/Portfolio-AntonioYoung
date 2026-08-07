@@ -1,14 +1,54 @@
 body {
-  background-color:#4D4D4D;
+  background-color:#261f1e;
 }
 
 h1 {
- font-family: Georgia; 
-    color:#81559E;
+ font-family: Garamond; 
+    color:#0a0808f8;
   text-align: center;
 }
 
 h2 {
-  font-family: Georgia;
+  text-align: center;
+  font-family: Garamond;
+  color:#0a0808f8;
   font-size: 20px;
 }
+p {
+ font-family: Garamond; 
+    color:#0a0808f8;
+  text-align: center;
+}
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #fffffff8
+}
+ul li {
+  float: left;
+}
+ul li a {
+  display: block;
+  color: black;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+ul li a:hover {
+  background-color: white
+}
+.my-button {
+  background-color: #fffffff8;
+  color: white
+  padding: 12px 24px;
+  
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  
+
+  
+  
+  
